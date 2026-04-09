@@ -1,6 +1,57 @@
+# -----------------------------
+# Python
+# -----------------------------
 __pycache__/
-*.pyc
-.env
-data/
-temp/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# -----------------------------
+# Distribution / packaging
+# -----------------------------
+build/
+dist/
+*.egg-info/
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
+
+# -----------------------------
+# OS files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# IDE / Editor
+# -----------------------------
+.vscode/
+.idea/
+
+# -----------------------------
+# Testing / Coverage
+# -----------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+
+# -----------------------------
+# Project-specific (IMPORTANT)
+# -----------------------------
 output.csv
+*.zip
+
+# Large XML files (optional - keep if you don't want to upload)
+# data/*.xml
+
+# -----------------------------
+# Misc
+# -----------------------------
+*.tmp
+*.swp

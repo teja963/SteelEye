@@ -1,7 +1,7 @@
 import os
 import pandas as pd
-from src.pipeline import DataPipeline
-from src.config import OUTPUT_FILE
+from SteelEye.src.pipeline import DataPipeline
+from SteelEye.src.config import OUTPUT_FILE
 
 
 TEST_FILE = "data/DLTINS_20210117_01of01.xml"

@@ -1,5 +1,5 @@
 import pandas as pd
-from src.transformer import DataTransformer
+from SteelEye.src.transformer import DataTransformer
 
 
 def test_transform_basic():

@@ -1,10 +1,10 @@
 import pandas as pd
 import logging
 from typing import List
-from src.parser import StreamXMLParser
-from src.transformer import DataTransformer
-from src.storage import Storage
-from src.config import CHUNK_SIZE, OUTPUT_FILE
+from SteelEye.src.parser import StreamXMLParser
+from SteelEye.src.transformer import DataTransformer
+from SteelEye.src.storage import Storage
+from SteelEye.src.config import CHUNK_SIZE, OUTPUT_FILE
 
 logger = logging.getLogger(__name__)
 
