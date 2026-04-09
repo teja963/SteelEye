@@ -1,5 +1,5 @@
 import pytest
-from SteelEye.src.parser import StreamXMLParser
+from src.parser import StreamXMLParser
 
 
 TEST_FILE = "data/DLTINS_20210117_01of01.xml"

@@ -1,7 +1,7 @@
 import xml.etree.ElementTree as ET
 from typing import Generator, Dict
 import logging
-from SteelEye.src.config import XML_NAMESPACE
+from src.config import XML_NAMESPACE
 
 logger = logging.getLogger(__name__)
 

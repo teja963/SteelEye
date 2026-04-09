@@ -1,7 +1,7 @@
 import logging
 from pathlib import Path
-from SteelEye.src.pipeline import DataPipeline
-from SteelEye.src.config import DATA_DIR
+from src.pipeline import DataPipeline
+from src.config import DATA_DIR
 
 logging.basicConfig(
     level=logging.INFO,
